@@ -13,7 +13,8 @@ import { DiaryBoard } from '../Diary';
 import { thock } from '../sound';
 
 const GocVui = lazy(() => import('./GocVui'));
-const TravelPage = lazy(() => import('./Travel'));
+const travelFile = import.meta.glob('./Travel.jsx')['./Travel.jsx']; // chỉ có trên máy, không có trên GitHub
+const TravelPage = travelFile ? lazy(travelFile) : null;
 
 const TAPES = {
   'du-an': ['React Native', 'Flutter', 'ESP32', 'Node.js', 'C# .NET', 'MQTT', 'Firebase', 'Arduino'],
@@ -50,7 +51,7 @@ export default function SubPage({ id, onNav }) {
         {id === 'du-an' && <ProjectsPage />}
         {id === 'thanh-tich' && <AchievementsPage />}
         {id === 'nhat-ky' && <DiaryBoard />}
-        {id === 'du-lich' && <Suspense fallback={<p className="pg-wait">Đang mở bản đồ…</p>}><TravelPage /></Suspense>}
+        {id === 'du-lich' && TravelPage && <Suspense fallback={<p className="pg-wait">Đang mở bản đồ…</p>}><TravelPage /></Suspense>}
         {id === 'cv' && <CvPage />}
         {id === 'lien-he' && <>
           <ContactPage />
