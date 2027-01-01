@@ -1,5 +1,22 @@
 [
   {
+    "id": "mydezhphaiic",
+    "title": "Olympic Tin Học Đà Nẵng✈️",
+    "date": "06/12/2026",
+    "text": "Lên đường thi Olympic Phần Mềm Nguồn Mở 2026",
+    "images": [
+      "/uploads/olympic-tin-hoc-da-nang-mydez6ou.jpg",
+      "/uploads/olympic-tin-hoc-da-nang-mydez9j7.jpg",
+      "/uploads/olympic-tin-hoc-da-nang-mydezc7s.jpg",
+      "/uploads/olympic-tin-hoc-da-nang-mydezetf.jpg"
+    ],
+    "look": {
+      "layout": "polaroid",
+      "font": "hand",
+      "color": "ink"
+    }
+  },
+  {
     "id": "mydejryy3mcb",
     "title": "ICTA 2026",
     "date": "27/11/2026",
