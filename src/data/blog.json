@@ -1,5 +1,19 @@
 [
   {
+    "id": "mydeeco7hr1d",
+    "title": "ICTA 2026",
+    "date": "27/11/2026",
+    "text": "",
+    "images": [
+      "/uploads/icta-2026-mydeea16.jpg"
+    ],
+    "look": {
+      "layout": "polaroid",
+      "font": "hand",
+      "color": "ink"
+    }
+  },
+  {
     "id": "mw38hkbh6acw",
     "title": "Săn mây Ba Vì",
     "date": "04/11/2026",
