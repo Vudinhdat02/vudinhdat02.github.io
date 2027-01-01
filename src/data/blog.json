@@ -1,29 +1,5 @@
 [
   {
-    "id": "mydeb9mx7ygy",
-    "title": "ICTA 2026",
-    "date": "02/01/2027",
-    "text": "Một chút hội thảo khoa học tại đất cảng Hải Phòng",
-    "images": [
-      "/uploads/icta-2026-mydeadcw.jpg",
-      "/uploads/icta-2026-mydeag3l.jpg",
-      "/uploads/icta-2026-mydeaj3u.jpg",
-      "/uploads/icta-2026-mydeameg.jpg",
-      "/uploads/icta-2026-mydeapoo.jpg",
-      "/uploads/icta-2026-mydeasox.jpg",
-      "/uploads/icta-2026-mydeavs3.jpg",
-      "/uploads/icta-2026-mydeaycn.jpg",
-      "/uploads/icta-2026-mydeb1ja.jpg",
-      "/uploads/icta-2026-mydeb49j.jpg",
-      "/uploads/icta-2026-mydeb6u4.jpg"
-    ],
-    "look": {
-      "layout": "polaroid",
-      "font": "hand",
-      "color": "ink"
-    }
-  },
-  {
     "id": "mw38hkbh6acw",
     "title": "Săn mây Ba Vì",
     "date": "04/11/2026",
