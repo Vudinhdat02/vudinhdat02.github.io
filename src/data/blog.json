@@ -1,5 +1,21 @@
 [
   {
+    "id": "mydfj2zr7pa8",
+    "title": "Một chút chill cuối năm",
+    "date": "10/12/2026",
+    "text": "",
+    "images": [
+      "/uploads/mot-chut-chill-cuoi-nam-mydfiv7v.jpg",
+      "/uploads/mot-chut-chill-cuoi-nam-mydfixk9.jpg",
+      "/uploads/mot-chut-chill-cuoi-nam-mydfj0gh.jpg"
+    ],
+    "look": {
+      "layout": "polaroid",
+      "font": "hand",
+      "color": "ink"
+    }
+  },
+  {
     "id": "mydfe0o5ixwi",
     "title": "Biển Mỹ Khê - Đà Nẵng",
     "date": "10/12/2026",
