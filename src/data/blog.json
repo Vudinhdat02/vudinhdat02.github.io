@@ -1,5 +1,19 @@
 [
   {
+    "id": "mydegesdhvk6",
+    "title": "ICTA 2026",
+    "date": "27/11/2026",
+    "text": "Đại học Hải Phòng",
+    "images": [
+      "/uploads/icta-2026-mydegc0n.jpg"
+    ],
+    "look": {
+      "layout": "polaroid",
+      "font": "hand",
+      "color": "ink"
+    }
+  },
+  {
     "id": "mydefae2ifne",
     "title": "ICTA 2026",
     "date": "27/11/2026",
