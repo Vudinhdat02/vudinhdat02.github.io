@@ -1,5 +1,19 @@
 [
   {
+    "id": "mydefae2ifne",
+    "title": "ICTA 2026",
+    "date": "27/11/2026",
+    "text": "",
+    "images": [
+      "/uploads/icta-2026-mydef85r.jpg"
+    ],
+    "look": {
+      "layout": "polaroid",
+      "font": "hand",
+      "color": "ink"
+    }
+  },
+  {
     "id": "mydeeco7hr1d",
     "title": "ICTA 2026",
     "date": "27/11/2026",
